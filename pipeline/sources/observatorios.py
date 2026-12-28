@@ -16,8 +16,8 @@ import re
 
 from .comun import get, get_json
 
-HIDRICO = "https://josehino.github.io/observatorio-hidrico-concepcion/data/data.js"
-SOSTENIBILIDAD = "https://josehino.github.io/observatorio-sostenibilidad-marbella/data/"
+HIDRICO = "https://ammaconsulting.github.io/observatorio-hidrico-concepcion/data/data.js"
+SOSTENIBILIDAD = "https://ammaconsulting.github.io/observatorio-sostenibilidad-marbella/data/"
 
 # Anos hidrologicos que se dibujan (octubre-septiembre)
 ANIOS_HIDRO = 15

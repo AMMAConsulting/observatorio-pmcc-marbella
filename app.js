@@ -83,10 +83,10 @@
   var F_HCM = { txt: 'Junta de Andalucía · Huella de Carbono de los Municipios (HCM), vía borrador del PMCC', url: 'https://portalrediam.cica.es/geonetwork/srv/api/records/13ba8c67-df0c-4b26-80ca-03911ff6ae2e' };
   var F_DGT = { txt: 'DGT · microdatos mensuales de matriculaciones', url: 'https://www.dgt.es/menusecundario/dgt-en-cifras/matraba-listados/matriculaciones-automoviles-mensual.html' };
   var F_NAP = { txt: 'Punto de Acceso Nacional (DGT/MITECO) · puntos de recarga', url: 'https://nap.dgt.es/en/dataset/puntos-de-recarga-electrica-para-vehiculos' };
-  var F_HID = { txt: 'REDIAM y Red Hidrosur, vía Observatorio hídrico de La Concepción', url: 'https://josehino.github.io/observatorio-hidrico-concepcion/' };
-  var F_AEMET = { txt: 'AEMET OpenData · estación 6083X Marbella, vía Observatorio de sostenibilidad', url: 'https://josehino.github.io/observatorio-sostenibilidad-marbella/' };
+  var F_HID = { txt: 'REDIAM y Red Hidrosur, vía Observatorio hídrico de La Concepción', url: 'https://ammaconsulting.github.io/observatorio-hidrico-concepcion/' };
+  var F_AEMET = { txt: 'AEMET OpenData · estación 6083X Marbella, vía Observatorio de sostenibilidad', url: 'https://ammaconsulting.github.io/observatorio-sostenibilidad-marbella/' };
   var F_PLAN = { txt: 'Borrador del PMCC de Marbella (v00, nov. 2025), tabla 41 · marco: Ley 8/2018 de Andalucía', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2018-15238' };
-  var F_SAT = { txt: 'Copernicus (Sentinel-2, Sentinel-3/Landsat, Sentinel-5P), vía Observatorio de sostenibilidad', url: 'https://josehino.github.io/observatorio-sostenibilidad-marbella/' };
+  var F_SAT = { txt: 'Copernicus (Sentinel-2, Sentinel-3/Landsat, Sentinel-5P), vía Observatorio de sostenibilidad', url: 'https://ammaconsulting.github.io/observatorio-sostenibilidad-marbella/' };
 
   var F_GHCN = { txt: 'NOAA GHCN-Daily · Málaga Aeropuerto (OMM 08482)', url: 'https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily' };
   var F_SST = { txt: 'NOAA OISST v2.1 · celda frente a Marbella', url: 'https://www.ncei.noaa.gov/products/optimum-interpolation-sst' };
